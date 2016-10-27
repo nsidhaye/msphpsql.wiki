@@ -4,17 +4,16 @@ Interested links :
 [installing-dependencies](https://docs.travis-ci.com/user/installing-dependencies/)
 
 ## Support
-Travis CI supports (for public repo)
-1. Ubuntu 14.04 LTS Server Edition 64 bit. 
-1. Ubuntu 12.04 LTS Server Edition 64 bit
+Travis CI supports (for public Repo) following Linux Distro [CI-Env:](https://docs.travis-ci.com/user/ci-environment/) 
+
+ 1. Ubuntu 12.04 LTS Server Edition 64 bit
+ 2. Ubuntu 14.04 LTS Server Edition 64 bit.
+
+Travis CI supports Mac too but for private repo.
 
 If you want latest like Ubuntu 16 then better to use Docker Env. 
-
-Basically we can create docker & push and then use that docker in Travis-ci
+Basically we can create docker & push and then use that [docker](https://docs.travis-ci.com/user/docker/) in Travis-ci
 
 
 ## PHP
 PHP runtimes are built using php-build.
-
-hhvm is also available. and the nightly builds are installed on-demand (as hhvm-nightly).
-
