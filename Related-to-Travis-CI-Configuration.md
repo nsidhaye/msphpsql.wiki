@@ -14,6 +14,16 @@ Travis CI supports Mac too but for private repo.
 If you want latest like Ubuntu 16 then better to use Docker Env. 
 Basically we can create docker & push and then use that [docker](https://docs.travis-ci.com/user/docker/) in Travis-ci
 
+> Need to check as per quick analysis docker is available for paid support. But no harm in trying 
+
+
+>`sudo: required`
+`dist: trusty`
+`language: php`
+`services:`
+`  - docker`
+
+
 
 ## PHP
 PHP runtimes are built using php-build.
