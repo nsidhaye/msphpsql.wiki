@@ -14,7 +14,7 @@ Travis CI supports Mac too but for private repo.
 If you want latest like Ubuntu 16 then better to use Docker Env. 
 Basically we can create docker & push and then use that [docker](https://docs.travis-ci.com/user/docker/) in Travis-ci
 
-> Need to check as per quick analysis docker is available for paid support. But no harm in trying 
+> Need to check as per quick analysis docker is available for paid support. But no harm in trying as Trusty Environment (which is available for both private & public) mentioned about [docker](https://docs.travis-ci.com/user/trusty-ci-environment#Docker).
 
 
 >`sudo: required`
