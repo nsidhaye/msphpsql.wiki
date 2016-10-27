@@ -23,7 +23,8 @@ Basically we can create docker & push and then use that [docker](https://docs.tr
 `services:`
 `  - docker`
 
-
+## Docker problem
+[centos-7-with-travis-ci](http://stackoverflow.com/questions/32535195/how-to-run-tests-on-centos-7-with-travis-ci)
 
 ## PHP
 PHP runtimes are built using php-build.
